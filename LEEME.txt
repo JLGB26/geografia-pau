@@ -1,0 +1,63 @@
+TALLERES DE GEOGRAFÍA PAU — cómo publicarlos y actualizarlos
+
+CONTENIDO
+  index.html   La portada. Es la página que compartirás.
+  talleres/    Los 13 talleres, un archivo por taller.
+  LEEME.txt    Estas instrucciones.
+
+PUBLICAR (solo la primera vez)
+  1. Descomprime el ZIP en tu ordenador.
+  2. Entra en https://github.com con tu cuenta.
+  3. Arriba a la derecha: "+" > "New repository".
+       Repository name: geografia-pau
+       Visibilidad: Public (necesario para Pages con la cuenta gratuita)
+     Pulsa "Create repository".
+  4. En la página del repositorio vacío, pulsa "uploading an existing file".
+  5. Abre la carpeta geografia-pau descomprimida, selecciona TODO lo que hay
+     dentro (index.html, la carpeta talleres y LEEME.txt) y arrástralo a la
+     página. Arrastra el contenido, no la carpeta geografia-pau.
+     Espera a que terminen de subir los archivos y pulsa "Commit changes".
+  6. "Settings" > "Pages" > en "Build and deployment":
+       Source: Deploy from a branch
+       Branch: main   /(root)
+     Pulsa "Save".
+  7. Espera unos minutos y recarga. Aparecerá la dirección, del tipo:
+       https://TU-USUARIO.github.io/geografia-pau/
+     Ese es el único enlace que tienes que dar a los alumnos.
+     Ábrelo tú antes y prueba a entrar en un par de talleres.
+
+ACTUALIZAR UN TALLER
+  1. Pon al archivo nuevo EXACTAMENTE el mismo nombre que el antiguo,
+     con las mismas mayúsculas. Por ejemplo:
+       Geografia_05_Biogeografia.html
+     Cuidado si el ordenador lo ha renombrado a "... (1).html".
+  2. En GitHub, entra en la carpeta "talleres".
+  3. "Add file" > "Upload files", arrastra el archivo y pulsa "Commit changes".
+     El antiguo se sustituye; los otros 12 y el enlace no cambian.
+  4. Espera unos minutos (puede tardar unos 10) y recarga con Ctrl+F5
+     (en Mac: Cmd+Shift+R). Comprueba el taller.
+  Si algo sale mal, sube otra vez el archivo anterior (guarda este ZIP).
+  Si el archivo nuevo viene en el formato antiguo, funcionará, pero con el
+  aspecto antiguo y pidiendo nombre: pide antes que lo adapten.
+
+  Si cambias el tema o la descripción de un taller y quieres que se note en la
+  portada, edita ese texto en index.html. Si no, no hace falta tocarlo.
+
+SI YA HABÍAS PUBLICADO LA VERSIÓN ANTERIOR
+  Sube encima index.html, LEEME.txt y la carpeta talleres, como en el paso 5.
+  El enlace no cambia.
+
+PARA TENER EN CUENTA
+  - Los talleres ya no piden nombre ni grupo, ni exportan el registro. El
+    progreso de cada alumno se guarda en SU navegador y SU dispositivo, y no
+    se puede pasar a otro. "Mi ficha" se puede imprimir o guardar en PDF, pero
+    sale sin nombre.
+  - En un ordenador compartido, todos ven el mismo avance. Para ponerlo a
+    cero: "Mi ficha" > "Empezar de cero".
+  - Quien ya hubiera trabajado con la versión anterior en el mismo navegador
+    conserva su avance si allí solo había un nombre (o entraba sin
+    identificarse).
+  - La web es pública: cualquiera con el enlace puede verla, incluidas las
+    soluciones. Revisa que puedes difundir las imágenes y textos incluidos.
+  - Los talleres funcionan sin instalar nada y no cargan nada de otras webs
+    para mostrarse.
